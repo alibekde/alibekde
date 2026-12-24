@@ -1,0 +1,100 @@
+# 👋 Hi, I'm Alibek Yo‘ldoshboyev
+
+### 🚀 Full-Stack Developer | AI & Automation Enthusiast | Startup Builder
+
+I'm a developer from **Uzbekistan** passionate about building modern digital products, intelligent automation systems, and scalable web applications.
+
+I enjoy transforming ideas into real-world solutions — from interactive websites and Telegram bots to AI-powered platforms and startup MVPs.
+
+My goal is to build technology that solves meaningful problems, creates value, and makes people's lives easier.
+
+---
+
+## 🧑‍💻 About Me
+
+- 🌍 Based in Uzbekistan
+- 💻 Focused on Full-Stack and modern Web Development
+- 🤖 Interested in Artificial Intelligence and Automation
+- 📱 Building Telegram Bots and Telegram Mini Apps
+- 🚀 Developing startup ideas and MVP products
+- 🧠 Constantly learning, experimenting, and improving
+- 🤝 Open to collaboration, internships, and interesting projects
+
+---
+
+## 💻 Tech Stack
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+**Frontend & mobile**
+
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-35495e?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D) ![React Native](https://img.shields.io/badge/React%20Native-20232a?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+**Backend & bots**
+
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white) ![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+
+**Data & tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+Here are some of the projects and products I'm working on:
+
+### 🏢 TALABAYT.UZ
+A dormitory management platform designed to simplify student accommodation management, attendance tracking, and administrative workflows.
+
+**Focus:** Full-Stack Development · Management Systems · Automation
+
+### 📊 [Mega Stroy CRM](https://github.com/alibekde/mega-stroy)
+A Telegram bot CRM with an admin panel for customers, sales, bonuses, reports and Excel export, plus a personal cabinet for customers.
+
+**Focus:** Python · aiogram · SQLite
+
+### 🏠 RoomAI
+An AI-powered interior design platform that helps users explore room design ideas and make smarter furniture and budget decisions.
+
+**Focus:** Artificial Intelligence · Telegram Mini Apps · Startup Development
+
+### 🎓 EduMap
+An education technology platform concept focused on connecting students, educational centers, and management systems.
+
+**Focus:** EdTech · SaaS · Full-Stack Development
+
+### 🤖 ZENTERX
+A technology and robotics initiative focused on robotics, software development, and innovative digital solutions.
+
+**Focus:** Robotics · Engineering · Software Development
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub stats](https://github-readme-stats.shion.dev/api?username=alibekde&theme=tokyonight&hide_border=true)
+
+![Contribution streak](https://streak-stats.demolab.com/?user=alibekde&theme=tokyonight&hide_border=true)
+
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=alibekde&theme=tokyonight&hide_border=true&layout=compact)
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/alibek-yo-ldoshboyev-5052a5331/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alibek_web_dev/)
+
+---
+
+## 💡 My Philosophy
+
+> Build with curiosity. Learn continuously. Turn ideas into impact.
+
+I'm always interested in learning, building meaningful products, and collaborating with people who are passionate about technology.
+
+**Let's build something meaningful! 🚀**
+
+![Profile views](https://komarev.com/ghpvc/?username=alibekde)
