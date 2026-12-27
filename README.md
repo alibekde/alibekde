@@ -27,7 +27,7 @@ My goal is to build technology that solves meaningful problems, creates value, a
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **Frontend & mobile**
 
@@ -39,7 +39,7 @@ My goal is to build technology that solves meaningful problems, creates value, a
 
 **Data & tools**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 ---
 
@@ -48,19 +48,25 @@ My goal is to build technology that solves meaningful problems, creates value, a
 ### 🤖 [ZenterX](https://zentrix-red.vercel.app/)
 My own tech company, where I'm Founder & CEO. We build software, robotics and AI products: SaaS platforms, mobile apps and Telegram bots for education, transport and business.
 
+Most of the projects below are in active development.
+
 ### 🌐 SaaS platforms
 
 | Project | What it does | Built with |
 |---|---|---|
 | **Avto Tuning UZ** | Car service and tuning workshop platform: public site, online booking, CRM, orders, inventory and finance | Next.js · TypeScript · Prisma · PostgreSQL |
 | **TALABAYT.UZ** | Dormitory management: admin panel, live attendance, PDF and Excel reports | React · Express · Prisma · Telegram bot |
-| **EduMap** | Education platform connecting students and educational centers | TypeScript |
+| **EduMap** | Marketplace of educational centers in Uzbekistan, plus a CRM for them: courses, groups, attendance, payments and leads | Next.js · NestJS · PostgreSQL · Redis |
+| **Nonxona** | Bakery management: point of sale, production, inventory, staff and finance | React · TypeScript · Vite |
+| **Smart Schedule** | Builds college class timetables automatically with an optimizer | NestJS · Next.js · PostgreSQL · Python OR-Tools |
 
 ### 📱 Mobile apps
 
 | Project | What it does | Built with |
 |---|---|---|
 | **DAYFLOW** | Personal productivity: tasks, calendar, habits, goals and focus timer, in English and Uzbek | Expo · React Native · Next.js · Supabase |
+| **AVTOYORDAM** | Roadside assistance for drivers, on Android and iOS | Expo · React Native · TypeScript · Supabase |
+| **[Smart Print](https://smart-print-psi.vercel.app)** | Send a document from your phone, choose print settings, see the price and track the print job | Flutter · FastAPI · PostgreSQL · Redis |
 
 ### 💬 Telegram bots
 
@@ -73,7 +79,7 @@ My own tech company, where I'm Founder & CEO. We build software, robotics and AI
 
 - **[RoomAI](https://t.me/RoomAiProBot)**: AI interior design in a Telegram Mini App. Upload a room photo to explore new design ideas and plan furniture and renovation budget. *MVP, in development*
 - **[HosilAI](https://t.me/HosilAI_bot)**: AI plant care assistant for farmers and gardeners in Uzbekistan. Send a plant photo to a Telegram bot to check for signs of disease or pests and get care advice in Uzbek. *In development*
-- **[JSM (John Soap MacTavish Robotics), FTC team 38244](https://ftc-events.firstinspires.org/team/38244)**: our FIRST Tech Challenge robotics team from Tashkent. At the Tashkent FIRST Regional in November 2026 we were Finalist Alliance Captain and won the Connect Award
+- **[JSM (John Soap MacTavish Robotics), FTC team 38244](https://ftc-events.firstinspires.org/team/38244)**: our FIRST Tech Challenge robotics team from Tashkent. At the Tashkent FIRST Regional in November 2026 we were Finalist Alliance Captain and won the Connect Award. *Robot code in Java*
 
 ---
 
