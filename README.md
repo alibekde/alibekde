@@ -71,8 +71,8 @@ My own tech company, where I'm Founder & CEO. We build software, robotics and AI
 
 ### 🧠 AI & robotics
 
-- **RoomAI**: AI interior design in a Telegram Mini App. Upload a room photo to explore new design ideas and plan furniture and renovation budget. *MVP, in development*
-- **HosilAI**: AI plant care assistant for farmers and gardeners in Uzbekistan. Send a plant photo to a Telegram bot to check for signs of disease or pests and get care advice in Uzbek. *In development*
+- **[RoomAI](https://t.me/RoomAiProBot)**: AI interior design in a Telegram Mini App. Upload a room photo to explore new design ideas and plan furniture and renovation budget. *MVP, in development*
+- **[HosilAI](https://t.me/HosilAI_bot)**: AI plant care assistant for farmers and gardeners in Uzbekistan. Send a plant photo to a Telegram bot to check for signs of disease or pests and get care advice in Uzbek. *In development*
 - **[JSM (John Soap MacTavish Robotics), FTC team 38244](https://ftc-events.firstinspires.org/team/38244)**: our FIRST Tech Challenge robotics team from Tashkent. At the Tashkent FIRST Regional in November 2026 we were Finalist Alliance Captain and won the Connect Award
 
 ---
