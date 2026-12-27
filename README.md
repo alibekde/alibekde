@@ -54,7 +54,7 @@ My own tech company, where I'm Founder & CEO. We build software, robotics and AI
 |---|---|---|
 | **Avto Tuning UZ** | Car service and tuning workshop platform: public site, online booking, CRM, orders, inventory and finance | Next.js · TypeScript · Prisma · PostgreSQL |
 | **TALABAYT.UZ** | Dormitory management: admin panel, live attendance, PDF and Excel reports | React · Express · Prisma · Telegram bot |
-| **EduMap** | Education platform connecting students and educational centers | EdTech · SaaS |
+| **EduMap** | Education platform connecting students and educational centers | TypeScript |
 
 ### 📱 Mobile apps
 
