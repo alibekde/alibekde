@@ -25,32 +25,110 @@ My goal is to build technology that solves meaningful problems, creates value, a
 
 ## 💻 Tech Stack
 
-| Area | Skills |
-|---|---|
-| **Markup & programming languages** | HTML · CSS · JavaScript · TypeScript · Python · Java · Kotlin · Dart · ReScript · PowerShell |
-| **Frontend** | React · Next.js · Vue.js · Vite · Tailwind CSS · Bootstrap · shadcn/ui · React Hook Form · Zustand · TanStack Query · Framer |
-| **Mobile** | React Native · Expo · Flutter · Jetpack Compose |
-| **Backend** | Node.js · Express · NestJS · FastAPI · Flask · Socket.io · REST API · JWT · Twilio |
-| **Telegram bots, AI & optimization** | Telegram Bot API · aiogram · Telegraf · Telegram Mini Apps · OpenAI API · TensorFlow · OR-Tools |
-| **Databases & ORM** | PostgreSQL · MySQL · SQLite · MongoDB · Redis · Supabase · Prisma · SQLAlchemy |
-| **DevOps** | Docker · Nginx · GitHub Actions · Vercel · Git · GitHub · GitLab |
-| **Tools & design** | Postman · VS Code · Android Studio · NPM · Yarn · pnpm · Windows Terminal · Figma · Canva |
+**Markup & programming languages**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![ReScript](https://img.shields.io/badge/ReScript-14162c?style=for-the-badge&logo=rescript&logoColor=e34c4c) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+<p>
+  <img src="assets/skills/html5.svg" alt="HTML" height="28">
+  <img src="assets/skills/css3.svg" alt="CSS" height="28">
+  <img src="assets/skills/javascript.svg" alt="JavaScript" height="28">
+  <img src="assets/skills/typescript.svg" alt="TypeScript" height="28">
+  <img src="assets/skills/python.svg" alt="Python" height="28">
+  <img src="assets/skills/java.svg" alt="Java" height="28">
+  <img src="assets/skills/kotlin.svg" alt="Kotlin" height="28">
+  <img src="assets/skills/dart.svg" alt="Dart" height="28">
+  <img src="assets/skills/rescript.svg" alt="ReScript" height="28">
+  <img src="assets/skills/powershell.svg" alt="PowerShell" height="28">
+</p>
 
-![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-35495e?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-black?style=for-the-badge&logo=shadcnui&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=white)
+**Frontend**
 
-![React Native](https://img.shields.io/badge/React%20Native-20232a?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+<p>
+  <img src="assets/skills/react.svg" alt="React" height="28">
+  <img src="assets/skills/next-js.svg" alt="Next.js" height="28">
+  <img src="assets/skills/vue-js.svg" alt="Vue.js" height="28">
+  <img src="assets/skills/vite.svg" alt="Vite" height="28">
+  <img src="assets/skills/tailwind-css.svg" alt="Tailwind CSS" height="28">
+  <img src="assets/skills/bootstrap.svg" alt="Bootstrap" height="28">
+  <img src="assets/skills/shadcn-ui.svg" alt="shadcn/ui" height="28">
+  <img src="assets/skills/react-hook-form.svg" alt="React Hook Form" height="28">
+  <img src="assets/skills/zustand.svg" alt="Zustand" height="28">
+  <img src="assets/skills/tanstack-query.svg" alt="TanStack Query" height="28">
+  <img src="assets/skills/framer.svg" alt="Framer" height="28">
+</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-4B5563?style=for-the-badge) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge)
+**Mobile**
 
-![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-2CA5E0?style=for-the-badge) ![Telegraf](https://img.shields.io/badge/Telegraf-26A5E4?style=for-the-badge) ![Telegram Mini Apps](https://img.shields.io/badge/Telegram%20Mini%20Apps-26A5E4?style=for-the-badge&logo=telegram&logoColor=white) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![OR-Tools](https://img.shields.io/badge/OR--Tools-4285F4?style=for-the-badge&logo=google&logoColor=white)
+<p>
+  <img src="assets/skills/react-native.svg" alt="React Native" height="28">
+  <img src="assets/skills/expo.svg" alt="Expo" height="28">
+  <img src="assets/skills/flutter.svg" alt="Flutter" height="28">
+  <img src="assets/skills/jetpack-compose.svg" alt="Jetpack Compose" height="28">
+</p>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+**Backend**
 
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-181717?style=for-the-badge&logo=gitlab&logoColor=white)
+<p>
+  <img src="assets/skills/node-js.svg" alt="Node.js" height="28">
+  <img src="assets/skills/express.svg" alt="Express" height="28">
+  <img src="assets/skills/nestjs.svg" alt="NestJS" height="28">
+  <img src="assets/skills/fastapi.svg" alt="FastAPI" height="28">
+  <img src="assets/skills/flask.svg" alt="Flask" height="28">
+  <img src="assets/skills/socket-io.svg" alt="Socket.io" height="28">
+  <img src="assets/skills/rest-api.svg" alt="REST API" height="28">
+  <img src="assets/skills/jwt.svg" alt="JWT" height="28">
+  <img src="assets/skills/twilio.svg" alt="Twilio" height="28">
+</p>
 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge) ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white) ![Yarn](https://img.shields.io/badge/Yarn-2C8EBB?style=for-the-badge&logo=yarn&logoColor=white) ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=for-the-badge) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge)
+**Telegram bots, AI & optimization**
+
+<p>
+  <img src="assets/skills/telegram-bot-api.svg" alt="Telegram Bot API" height="28">
+  <img src="assets/skills/aiogram.svg" alt="aiogram" height="28">
+  <img src="assets/skills/telegraf.svg" alt="Telegraf" height="28">
+  <img src="assets/skills/telegram-mini-apps.svg" alt="Telegram Mini Apps" height="28">
+  <img src="assets/skills/openai-api.svg" alt="OpenAI API" height="28">
+  <img src="assets/skills/tensorflow.svg" alt="TensorFlow" height="28">
+  <img src="assets/skills/or-tools.svg" alt="OR-Tools" height="28">
+</p>
+
+**Databases & ORM**
+
+<p>
+  <img src="assets/skills/postgresql.svg" alt="PostgreSQL" height="28">
+  <img src="assets/skills/mysql.svg" alt="MySQL" height="28">
+  <img src="assets/skills/sqlite.svg" alt="SQLite" height="28">
+  <img src="assets/skills/mongodb.svg" alt="MongoDB" height="28">
+  <img src="assets/skills/redis.svg" alt="Redis" height="28">
+  <img src="assets/skills/supabase.svg" alt="Supabase" height="28">
+  <img src="assets/skills/prisma.svg" alt="Prisma" height="28">
+  <img src="assets/skills/sqlalchemy.svg" alt="SQLAlchemy" height="28">
+</p>
+
+**DevOps**
+
+<p>
+  <img src="assets/skills/docker.svg" alt="Docker" height="28">
+  <img src="assets/skills/nginx.svg" alt="Nginx" height="28">
+  <img src="assets/skills/github-actions.svg" alt="GitHub Actions" height="28">
+  <img src="assets/skills/vercel.svg" alt="Vercel" height="28">
+  <img src="assets/skills/git.svg" alt="Git" height="28">
+  <img src="assets/skills/github.svg" alt="GitHub" height="28">
+  <img src="assets/skills/gitlab.svg" alt="GitLab" height="28">
+</p>
+
+**Tools & design**
+
+<p>
+  <img src="assets/skills/postman.svg" alt="Postman" height="28">
+  <img src="assets/skills/vs-code.svg" alt="VS Code" height="28">
+  <img src="assets/skills/android-studio.svg" alt="Android Studio" height="28">
+  <img src="assets/skills/npm.svg" alt="NPM" height="28">
+  <img src="assets/skills/yarn.svg" alt="Yarn" height="28">
+  <img src="assets/skills/pnpm.svg" alt="pnpm" height="28">
+  <img src="assets/skills/windows-terminal.svg" alt="Windows Terminal" height="28">
+  <img src="assets/skills/figma.svg" alt="Figma" height="28">
+  <img src="assets/skills/canva.svg" alt="Canva" height="28">
+</p>
 
 ---
 
