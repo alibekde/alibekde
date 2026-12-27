@@ -73,7 +73,7 @@ My own tech company, where I'm Founder & CEO. We build software, robotics and AI
 
 - **RoomAI**: AI interior design that helps people explore room ideas and plan furniture and budget
 - **HosilAI**: AI project by ZenterX
-- **FTC 38244**: competition robot
+- **[JSM, FTC team 38244](https://ftc-events.firstinspires.org/team/38244)**: our FIRST Tech Challenge robotics team from Tashkent. At the Tashkent FIRST Regional in November 2026 we were Finalist Alliance Captain and won the Connect Award
 
 ---
 
