@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Alibek Yo‘ldoshboyev
 
-### 🚀 Full-Stack Developer | AI & Automation Enthusiast | Startup Builder
+### 🚀 Full-Stack Developer | Founder of ZenterX | AI & Automation
 
 I'm a developer from **Uzbekistan** passionate about building modern digital products, intelligent automation systems, and scalable web applications.
 
@@ -45,32 +45,35 @@ My goal is to build technology that solves meaningful problems, creates value, a
 
 ## 🚀 Featured Projects
 
-Here are some of the projects and products I'm working on:
+### 🤖 [ZenterX](https://zentrix-red.vercel.app/)
+My own tech company, where I'm Founder & CEO. We build software, robotics and AI products: SaaS platforms, mobile apps and Telegram bots for education, transport and business.
 
-### 🏢 TALABAYT.UZ
-A dormitory management platform designed to simplify student accommodation management, attendance tracking, and administrative workflows.
+### 🌐 SaaS platforms
 
-**Focus:** React · Express · Prisma · Telegram bot
+| Project | What it does | Built with |
+|---|---|---|
+| **Avto Tuning UZ** | Car service and tuning workshop platform: public site, online booking, CRM, orders, inventory and finance | Next.js · TypeScript · Prisma · PostgreSQL |
+| **TALABAYT.UZ** | Dormitory management: admin panel, live attendance, PDF and Excel reports | React · Express · Prisma · Telegram bot |
+| **EduMap** | Education platform connecting students and educational centers | EdTech · SaaS |
 
-### 📊 [Mega Stroy CRM](https://github.com/alibekde/mega-stroy)
-A Telegram bot CRM with an admin panel for customers, sales, bonuses, reports and Excel export, plus a personal cabinet for customers.
+### 📱 Mobile apps
 
-**Focus:** Python · aiogram · SQLite
+| Project | What it does | Built with |
+|---|---|---|
+| **DAYFLOW** | Personal productivity: tasks, calendar, habits, goals and focus timer, in English and Uzbek | Expo · React Native · Next.js · Supabase |
 
-### 🏠 RoomAI
-An AI-powered interior design platform that helps users explore room design ideas and make smarter furniture and budget decisions.
+### 💬 Telegram bots
 
-**Focus:** Artificial Intelligence · Telegram Mini Apps · Startup Development
+| Project | What it does | Built with |
+|---|---|---|
+| **Davomat** | Student attendance through a Telegram bot, with a web panel and automatic group reports | FastAPI · aiogram · Next.js · PostgreSQL |
+| **[Mega Stroy CRM](https://github.com/alibekde/mega-stroy)** | Customers, sales, bonuses, reports and Excel export, plus a customer cabinet | Python · aiogram · SQLite |
 
-### 🎓 EduMap
-An education technology platform concept focused on connecting students, educational centers, and management systems.
+### 🧠 AI & robotics
 
-**Focus:** EdTech · SaaS · Full-Stack Development
-
-### 🤖 ZENTERX
-A technology and robotics initiative focused on robotics, software development, and innovative digital solutions.
-
-**Focus:** Robotics · Engineering · Software Development
+- **RoomAI**: AI interior design that helps people explore room ideas and plan furniture and budget
+- **HosilAI**: AI project by ZenterX
+- **FTC 38244**: competition robot
 
 ---
 
@@ -86,7 +89,7 @@ A technology and robotics initiative focused on robotics, software development, 
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/alibek-yo-ldoshboyev-5052a5331/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alibek_web_dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge)](https://zentrix-red.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/alibek-yo-ldoshboyev-5052a5331/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alibek_web_dev/)
 
 ---
 
